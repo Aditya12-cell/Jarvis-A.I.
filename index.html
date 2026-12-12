@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JARVIS AI Assistant</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>J.A.R.V.I.S</h1>
+        <p class="subtitle">YOUR PERSONAL AI ASSISTANT</p>
+
+        <!-- JARVIS Animation -->
+        <div class="circle">
+            <div class="inner-circle">J</div>
+        </div>
+
+        <h2>Welcome, Sir!</h2>
+        <p class="status">JARVIS SYSTEM ONLINE</p>
+
+        <!-- Action Buttons -->
+        <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 10px;">
+            <button id="startBtn">🎤 START JARVIS</button>
+            <button id="shareBtn">🖥️ SHARE SCREEN</button>
+            <button id="clientModeBtn">🤝 CLIENT MODE: OFF</button>
+        </div>
+
+        <!-- Live Screen Share Preview -->
+        <video id="screenPreview" autoplay muted style="display:none; width:100%; max-height:180px; margin-top:15px; border:1px solid #00eaff; border-radius:10px;"></video>
+
+        <p class="message">
+            System ready. Awaiting your command.
+        </p>
+
+        <!-- Chat Section -->
+        <div class="chat-container">
+            <div class="chat-box" id="chatBox">
+                <div class="bot-message">
+                    Hello Sir! I am JARVIS. How can I help you?
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask JARVIS anything..."
+                >
+                <button id="sendBtn">SEND</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
